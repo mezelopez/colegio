@@ -1,0 +1,437 @@
+/* line 11, ../../sass/screen.sass */
+input:-moz-placeholder {
+  color: #aaaaaa !important;
+}
+
+/* line 14, ../../sass/screen.sass */
+input:-ms-input-placeholder {
+  color: #aaaaaa !important;
+}
+
+/* line 18, ../../sass/screen.sass */
+input:-webkit-input-placeholder {
+  color: #aaaaaa !important;
+}
+
+/* line 21, ../../sass/screen.sass */
+.nombre-dato {
+  font-weight: bold;
+}
+
+/* line 24, ../../sass/screen.sass */
+label.error {
+  font-size: 10px;
+  color: #ed5353;
+  padding: 0.2em;
+}
+
+/* line 34, ../../sass/screen.sass */
+#productor-alta, #parcela-alta {
+  /* #resultados-precarga
+   *
+   * max-height: 600px
+   * overflow: auto
+   * font-size: 12px
+   * margin-bottom: 20px */
+}
+/* line 36, ../../sass/screen.sass */
+#productor-alta .accordion-group .accordion-heading .accordion-toggle, #parcela-alta .accordion-group .accordion-heading .accordion-toggle {
+  display: inline;
+  padding: 8px 15px 8px 10px;
+}
+/* line 39, ../../sass/screen.sass */
+#productor-alta .accordion-group .accordion-heading button.delete-parcela, #parcela-alta .accordion-group .accordion-heading button.delete-parcela {
+  margin: auto;
+}
+
+/* line 51, ../../sass/screen.sass */
+#productor-buscar .buscar-productores {
+  font-size: 12px;
+}
+/* line 53, ../../sass/screen.sass */
+#productor-buscar .buscar-productores .tr-datos {
+  display: none;
+}
+/* line 55, ../../sass/screen.sass */
+#productor-buscar .buscar-productores .tr-datos p {
+  margin: 0 0 10px 30px;
+  font-size: 11px;
+}
+
+/* line 59, ../../sass/screen.sass */
+.table {
+  font-size: 12px;
+}
+/* line 61, ../../sass/screen.sass */
+.table .th_id, .table .th_apto {
+  width: 5%;
+}
+/* line 63, ../../sass/screen.sass */
+.table .th_fecha, .table .th_aceptacioacuten, .table .th_rubro, .table .th_cantmuestras, .table .th_potsemill, .table .th_fechainicio, .table .th_fechafin, .table .th_kmsrecorridos {
+  width: 8%;
+}
+/* line 65, ../../sass/screen.sass */
+.table .th_codestudio, .table .th_archivo, .table .th_tema {
+  width: 9%;
+}
+/* line 67, ../../sass/screen.sass */
+.table .th_lote, .table .th_parcela {
+  width: 15%;
+}
+
+/* line 71, ../../sass/screen.sass */
+table {
+  table-layout: fixed;
+  word-wrap: break-word;
+}
+
+/* line 79, ../../sass/screen.sass */
+#parcela-alta .control-group .span3 p {
+  font-size: 12px;
+}
+
+/* line 85, ../../sass/screen.sass */
+#visita-buscar .buscar-visitas .tr-datos {
+  font-size: 0.8em;
+}
+
+/* line 90, ../../sass/screen.sass */
+#logo img {
+  max-height: 18px;
+}
+
+/* line 94, ../../sass/screen.sass */
+#footer {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: solid 2px lightgrey;
+}
+/* line 98, ../../sass/screen.sass */
+#footer .logo-ft {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* line 105, ../../sass/screen.sass */
+.chzn-container .search-field input {
+  min-width: 200px !important;
+}
+/* line 107, ../../sass/screen.sass */
+.chzn-container .chzn-drop {
+  min-width: 500px !important;
+  max-width: 600px !important;
+}
+
+/* PORTLETS */
+/* line 112, ../../sass/screen.sass */
+.box {
+  margin-bottom: 10px;
+  /* .box-btn
+   * border: 1px solid rgba(0, 0, 0, 0.2)
+   * border-radius: 3px 3px 3px 3px
+   * box-shadow: 0 1px 0 rgba(255, 255, 255, 0.3)
+   * background-position: center center
+   * cursor: pointer
+   * display: block
+   * float: right
+   * height: 14px
+   * margin-left: 2px
+   * margin-right: 2px
+   * overflow: hidden
+   * text-decoration: none
+   * width: 14px
+   * [class^="icon-"], [class*=" icon-"]
+   *   vertical-align: top */
+}
+/* line 114, ../../sass/screen.sass */
+.box h4.box-header {
+  cursor: move;
+  list-style: none outside none;
+  margin: 0;
+  padding: 7px;
+  size: 10px;
+  background-color: #fbfbfb;
+  background-image: -moz-linear-gradient(center top, white, whitesmoke);
+  background-repeat: repeat-x;
+  border: 1px solid #dddddd;
+  box-shadow: 0 1px 0 white inset;
+}
+/* line 126, ../../sass/screen.sass */
+.box .box-content {
+  padding: 10px;
+}
+/* line 146, ../../sass/screen.sass */
+.box .box-container-closed {
+  display: none;
+}
+/* line 149, ../../sass/screen.sass */
+.box .box-container-toggle {
+  border-bottom: 1px solid #dddddd;
+  border-left: 1px solid #dddddd;
+  border-radius: 0 0 3px 3px;
+  border-right: 1px solid #dddddd;
+}
+/* line 155, ../../sass/screen.sass */
+.box .box-placeholder {
+  background-color: whitesmoke;
+  border: 1px dashed #dddddd;
+  display: block;
+  margin-bottom: 13px !important;
+  margin-left: 1%;
+  margin-right: 0.6%;
+}
+/* line 162, ../../sass/screen.sass */
+.box .box-placeholder * {
+  visibility: hidden;
+}
+/* line 165, ../../sass/screen.sass */
+.box .column {
+  min-height: 20px;
+}
+
+/* Submenus */
+/* line 170, ../../sass/screen.sass */
+.dropdown-submenu {
+  position: relative;
+}
+/* line 172, ../../sass/screen.sass */
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  -webkit-border-radius: 0 6px 6px 6px;
+  -moz-border-radius: 0 6px 6px 6px;
+  border-radius: 0 6px 6px 6px;
+}
+/* line 181, ../../sass/screen.sass */
+.dropdown-submenu:hover > .dropdown-menu {
+  display: block;
+}
+/* line 183, ../../sass/screen.sass */
+.dropdown-submenu:hover > a:after {
+  border-left-color: white;
+}
+/* line 185, ../../sass/screen.sass */
+.dropdown-submenu > a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+/* line 197, ../../sass/screen.sass */
+.dropdown-submenu.pull-left {
+  float: none;
+}
+/* line 199, ../../sass/screen.sass */
+.dropdown-submenu.pull-left > .dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  -webkit-border-radius: 6px 0 6px 6px;
+  -moz-border-radius: 6px 0 6px 6px;
+  border-radius: 6px 0 6px 6px;
+}
+
+/* Chosen */
+/* line 209, ../../sass/screen.sass */
+select.form-control + .chosen-container.chosen-container-single .chosen-single {
+  display: block;
+  width: 100%;
+  height: 34px;
+  padding: 6px 12px;
+  font-size: 14px;
+  line-height: 1.42857;
+  color: #555555;
+  vertical-align: middle;
+  background-color: white;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+  transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+  background-image: none;
+}
+/* line 226, ../../sass/screen.sass */
+select.form-control + .chosen-container.chosen-container-single .chosen-single div {
+  top: 4px;
+  color: black;
+}
+/* line 229, ../../sass/screen.sass */
+select.form-control + .chosen-container .chosen-drop {
+  background-color: white;
+  border: 1px solid #cccccc;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  -webkit-box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+  background-clip: padding-box;
+  margin: 2px 0 0;
+}
+/* line 238, ../../sass/screen.sass */
+select.form-control + .chosen-container .chosen-search input[type=text] {
+  display: block;
+  width: 100%;
+  height: 34px;
+  padding: 6px 12px;
+  font-size: 14px;
+  line-height: 1.42857;
+  color: #555555;
+  vertical-align: middle;
+  background-color: white;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+  transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+  background-image: none;
+}
+/* line 255, ../../sass/screen.sass */
+select.form-control + .chosen-container .chosen-results {
+  margin: 2px 0 0;
+  padding: 5px 0;
+  font-size: 14px;
+  list-style: none;
+  background-color: white;
+  margin-bottom: 5px;
+}
+/* line 262, ../../sass/screen.sass */
+select.form-control + .chosen-container .chosen-results li.group-result {
+  font-size: 18px;
+  color: gray;
+  cursor: default;
+  display: list-item;
+  font-weight: bold;
+  padding: 5px 0px 5px 7px !important;
+}
+/* line 269, ../../sass/screen.sass */
+select.form-control + .chosen-container .chosen-results li.group-result:hover {
+  background-color: transparent;
+  color: gray;
+}
+/* line 272, ../../sass/screen.sass */
+select.form-control + .chosen-container .chosen-results li {
+  display: block;
+  padding: 3px 20px;
+  clear: both;
+  font-weight: normal;
+  line-height: 1.42857;
+  color: #333333;
+  white-space: nowrap;
+  background-image: none;
+}
+/* line 281, ../../sass/screen.sass */
+select.form-control + .chosen-container .chosen-results li.active-result {
+  display: block;
+  padding: 3px 20px;
+  clear: both;
+  font-weight: normal;
+  line-height: 1.42857;
+  color: #333333;
+  white-space: nowrap;
+  background-image: none;
+}
+/* line 290, ../../sass/screen.sass */
+select.form-control + .chosen-container .chosen-results li:hover, select.form-control + .chosen-container .chosen-results li.active-result:hover, select.form-control + .chosen-container .chosen-results li.highlighted {
+  color: white;
+  text-decoration: none;
+  background-color: #428bca;
+  background-image: none;
+}
+/* line 296, ../../sass/screen.sass */
+select.form-control + .chosen-container-multi .chosen-choices {
+  display: block;
+  width: 100%;
+  min-height: 34px;
+  padding: 6px;
+  font-size: 14px;
+  line-height: 1.42857;
+  color: #555555;
+  vertical-align: middle;
+  background-color: white;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+  transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+  background-image: none;
+}
+/* line 314, ../../sass/screen.sass */
+select.form-control + .chosen-container-multi .chosen-choices li.search-field input[type="text"] {
+  height: auto;
+  padding: 5px 0;
+}
+/* line 317, ../../sass/screen.sass */
+select.form-control + .chosen-container-multi .chosen-choices li.search-choice {
+  background-image: none;
+  padding: 3px 24px 3px 5px;
+  margin: 0 6px 0 0;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 1.42857;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  color: #333333;
+  background-color: white;
+  border-color: #cccccc;
+}
+/* line 333, ../../sass/screen.sass */
+select.form-control + .chosen-container-multi .chosen-choices li.search-choice .search-choice-close {
+  top: 8px;
+  right: 6px;
+}
+/* line 336, ../../sass/screen.sass */
+select.form-control + .chosen-container-multi.chosen-container-active .chosen-choices {
+  border-color: #66afe9;
+  outline: 0;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+}
+/* line 342, ../../sass/screen.sass */
+select.form-control + .chosen-container.chosen-container-single.chosen-container-active .chosen-single, select.form-control + .chosen-container .chosen-search input[type=text]:focus {
+  border-color: #66afe9;
+  outline: 0;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+}
+/* line 347, ../../sass/screen.sass */
+select.form-control + .chosen-container-multi .chosen-results li.result-selected {
+  display: list-item;
+  color: #cccccc;
+  cursor: default;
+  background-color: white;
+}
+
+/* Row con margen bottom */
+/* line 354, ../../sass/screen.sass */
+.row.row-margin {
+  margin-bottom: 15px !important;
+}
+
+/* DATEPICKER */
+/* line 358, ../../sass/screen.sass */
+.ui-datepicker {
+  z-index: 100000 !important;
+}
+
+/*
+#contenedor {
+  min-height: 860px;
+  background-color: #F9F9F9;
+  overflow-y: scroll;
+  height: expression(this.scrollHeight > 301? "300px": "auto");
+}
+*/

@@ -1,0 +1,24 @@
+PLAN DE ESTUDIO
+	- Listado de Cursos y Asignaturas.	
+	- Períodos de Evaluación. (Trimestral, Cuatrimestral)
+
+ALUMNOS
+	- Ficha de datos personales.	
+	- Datos del tutor (Nombre, Parentezco, Teléfono, Email)
+	- Cantidad de alumnos.
+	- Novedades y Observaciones.
+
+EVALUACIONES / NOTAS
+	- Carga de datos (¿quién se encarga? preceptor/profesor)
+
+COBRANZAS
+	- Cantidad de obligaciones a pagar.
+	- Matrícula.
+	- Monto. (Fijo o Vaiable)
+	- Recargos por mora.
+
+DOCENTES
+	- Ficha de datos personales.	
+
+USUARIOS
+	- Perfiles.	

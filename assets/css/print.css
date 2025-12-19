@@ -1,0 +1,22 @@
+/* line 1, ../../sass/print.sass */
+body {
+  font-size: 11pt !important;
+}
+
+/* line 3, ../../sass/print.sass */
+.no-print {
+  display: none !important;
+}
+
+/* line 6, ../../sass/print.sass */
+#reporte_actividades_usuario #filtros {
+  font-size: 10pt !important;
+}
+/* line 8, ../../sass/print.sass */
+#reporte_actividades_usuario #filtros .chosen-choices {
+  border: solid 0px;
+}
+/* line 11, ../../sass/print.sass */
+#reporte_actividades_usuario #footer img {
+  width: 80px;
+}
